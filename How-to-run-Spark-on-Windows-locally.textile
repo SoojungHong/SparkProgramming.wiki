@@ -1,7 +1,12 @@
+-------------------------
 1. Spark download site 
+-------------------------
 https://spark.apache.org/downloads.html
 
-2. To run Spark locally (https://stackoverflow.com/questions/25481325/how-to-set-up-spark-on-windows)
+-------------------------
+2. To run Spark locally 
+-------------------------
+(https://stackoverflow.com/questions/25481325/how-to-set-up-spark-on-windows)
 Steps to install Spark in local mode:
 
 Install Java 7 or later. To test java installation is complete, open command prompt type java and hit enter. If you receive a message 'Java' is not recognized as an internal or external command. You need to configure your environment variables, JAVA_HOME and PATH to point to the path of jdk.
@@ -17,4 +22,8 @@ We will be using a pre-built Spark package, so choose a Spark pre-built package 
 Set SPARK_HOME and add %SPARK_HOME%\bin in PATH variable in environment variables.
 Run command: spark-shell
 Open http://localhost:4040/ in a browser to see the SparkContext web UI.
- 
+
+--------------------------------------------------------------
+3. build.sbt Setting load Spark library correctly in runtime
+--------------------------------------------------------------
+Dependencies with "provided" scope are only available during compilation and testing, and are not available at runtime or for packaging.  
