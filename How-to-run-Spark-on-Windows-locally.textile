@@ -27,3 +27,8 @@ Open http://localhost:4040/ in a browser to see the SparkContext web UI.
 3. build.sbt Setting load Spark library correctly in runtime
 --------------------------------------------------------------
 Dependencies with "provided" scope are only available during compilation and testing, and are not available at runtime or for packaging.  
+
+--------------------------------------
+ 4. Spark app reads Cassandra table 
+--------------------------------------
+https://github.com/datastax/spark-cassandra-connector/blob/master/doc/14_data_frames.md
