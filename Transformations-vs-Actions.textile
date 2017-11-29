@@ -8,3 +8,7 @@ Transformation
 A Transformation is a function that produces new RDD from the existing RDDs.It takes RDD as input and produces one or more RDD as output. Each time it creates new RDD when we apply any transformation. Thus, the so input RDDs, cannot be changed since RDD are immutable in nature.
 
 It takes RDD as input and produces one or more RDD as output. Each time it creates new RDD when we apply any transformation. Thus, the so input RDDs, cannot be changed since RDD are immutable in nature.
+
+Transformations are lazy in nature i.e., they get execute when we call an action.  They are not executed immediately. Two most basic type of transformations is a map(), filter(). 
+
+After the transformation, the resultant RDD is always different from its parent RDD. It can be smaller (e.g. filter, count, distinct, sample), bigger (e.g. flatMap(), union(), Cartesian()) or the same size (e.g. map).
