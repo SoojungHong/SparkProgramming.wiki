@@ -1,0 +1,3 @@
+Two types of Apache Spark RDD operations are Transformations and Actions. 
+
+Transformation : A Transformation is a function that produces new RDD from the existing RDDs
