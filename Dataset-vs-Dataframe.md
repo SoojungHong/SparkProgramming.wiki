@@ -1,0 +1,2 @@
+The difference between Dataset vs. Dataframe is type info
+Datasets are DataFrames with the types of the columns defined. When converting a Dataset to DataFrame only the type info is lost otherwise the object is the same and vica versa i.e. you can convert a DataFrame to Dataset by defining the types of the columns in a case class.
