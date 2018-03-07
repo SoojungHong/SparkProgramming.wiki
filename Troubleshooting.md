@@ -13,3 +13,14 @@ To enable Hive integration for Spark SQL along with its JDBC server and CLI, add
 
 # Apache Hadoop 2.4.X with Hive 1.2.1 support
 mvn -Pyarn -Phadoop-2.4 -Dhadoop.version=2.4.0 -Phive -Phive-thriftserver -DskipTests clean package
+
+---------------
+
+https://stackoverflow.com/questions/34793236/spark-shell-object-xxx-is-not-a-member-of-package-yyy
+
+
+Try using --driver-library-path on your command line when executing the shell as explained here.
+
+And you can get similar help using ./spark-shell --help
+
+
