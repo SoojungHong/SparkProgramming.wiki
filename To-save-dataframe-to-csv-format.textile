@@ -1,0 +1,8 @@
+1. In build.sbt, add following 
+libraryDependencies += "com.databricks" % "spark-csv_2.10" % "1.1.0"
+
+2. In the code 
+ hiveDF.write.format("com.databricks.spark.csv").option("compression", "gzip").saveAsTable("cooked_pea_account_test")
+
+3. when run the spark job 
+>sudo spark-submit --class SimpleApp --packages com.databricks:spark-csv_2.10:1.1.0 cookingpeas.jar
