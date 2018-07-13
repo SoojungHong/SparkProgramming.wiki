@@ -37,6 +37,12 @@ On the other hand, when calling groupByKey - all the key-value pairs are shuffle
 
 ![](https://databricks.gitbooks.io/databricks-spark-knowledge-base/content/images/reduce_by.png)
 
+
+### Action 
+
+An action is one of the ways of sending data from Executer to the driver. Executors are agents that are responsible for executing a task. While the driver is a JVM process that coordinates workers and execution of the task.
+
+
 ### Reference : (Very good)
 
 https://data-flair.training/blogs/spark-rdd-operations-transformations-actions/
